@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cupcake Page</title>
+
+<style>
+body{
+  margin:0;
+  font-family: Arial, sans-serif;
+  background:#f3f1f7;
+}
+
+/* Header */
+.header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 40px;
+}
+
+.nav a{
+  margin:0 12px;
+  text-decoration:none;
+  color:#555;
+}
+
+.login{
+  border:1px solid #aaa;
+  padding:6px 12px;
+  border-radius:15px;
+}
+
+/* Layout */
+.container{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:40px;
+}
+
+/* Image side */
+.image-box{
+  width:50%;
+  background:linear-gradient(135deg,#c77dff,#ff9ad5);
+  padding:20px;
+}
+
+/* Bounce animation */
+.image-box img{
+  width:100%;
+  animation:bounce 2s infinite;
+}
+
+@keyframes bounce{
+  0%,100%{ transform:translateY(0); }
+  50%{ transform:translateY(-15px); }
+}
+
+/* Text zside */
+.text{
+  width:45%;
+}
+
+.text h1{
+  font-size:32px;
+  color:#333;
+}
+
+.text span{
+  color:#7b4cff;
+  font-weight:bold;
+}
+
+.text p{
+  color:#777;
+}
+
+.btn{
+  background:#7b4cff;
+  color:white;
+  padding:10px 20px;
+  border:none;
+  border-radius:20px;
+  cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+  <div><strong>SiteLogo</strong></div>
+
+  <div class="nav">
+    <a href="#">About</a>
+    <a href="#">Features</a>
+    <a href="#">Pricing</a>
+    <a href="#">Gallery</a>
+    <a href="#">Team</a>
+    <a href="#" class="login">Log in</a>
+  </div>
+</div>
+
+<div class="container">
+
+  <div class="image-box">
+    <img src="image 150 (1).png"img">
+  </div>
+  <div class="text">
+    <h1>Delicious cupcakes from <span>CupYork</span></h1>
+    <p>You beautiful and deserve delicious cupcakes. Buy it now and enjoy the tenderness!</p>
+    <button class="btn">Buy now</button>
+  </div>
+
+</div>
+
+</body>
+</html>
